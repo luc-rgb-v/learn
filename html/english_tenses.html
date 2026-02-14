@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>English Tenses Table</title>
+
+  <style>
+    :root{
+      --bg: #f7f9ff;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+
+      /* Bright accents */
+      --blue: #2563eb;
+      --green: #16a34a;
+      --orange: #f97316;
+      --pink: #db2777;
+
+      --radius: 14px;
+    }
+
+    *{ box-sizing: border-box; }
+
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans";
+      background: linear-gradient(135deg, #eef2ff, #f0fdf4);
+      color: var(--text);
+      padding: 28px 14px 40px;
+    }
+
+    .wrap{
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h1{
+      margin: 0 0 6px;
+      font-size: clamp(20px, 2.2vw, 28px);
+      letter-spacing: .2px;
+    }
+
+    .subtitle{
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card{
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    }
+
+    .table-wrap{
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table{
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 880px;
+    }
+
+    thead th{
+      text-align: left;
+      font-size: 13px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: #0b1220;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--line);
+      padding: 14px 14px;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+
+    tbody th, tbody td{
+      border-bottom: 1px solid var(--line);
+      padding: 14px 14px;
+      vertical-align: top;
+    }
+
+    tbody tr:last-child th,
+    tbody tr:last-child td{
+      border-bottom: none;
+    }
+
+    tbody th{
+      width: 220px;
+      font-size: 14px;
+      background: #fbfdff;
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    tbody tr:nth-child(even) td{
+      background: #fcfcff;
+    }
+
+    .cell{
+      display: grid;
+      gap: 10px;
+    }
+
+    .example{
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    /* Bright pill styles */
+    .pill{
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      padding: 7px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .dot{
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+    }
+
+    .pill.blue{
+      background: rgba(37, 99, 235, 0.10);
+      border-color: rgba(37, 99, 235, 0.25);
+      color: var(--blue);
+    }
+    .pill.green{
+      background: rgba(22, 163, 74, 0.10);
+      border-color: rgba(22, 163, 74, 0.25);
+      color: var(--green);
+    }
+    .pill.orange{
+      background: rgba(249, 115, 22, 0.12);
+      border-color: rgba(249, 115, 22, 0.28);
+      color: var(--orange);
+    }
+    .pill.pink{
+      background: rgba(219, 39, 119, 0.10);
+      border-color: rgba(219, 39, 119, 0.25);
+      color: var(--pink);
+    }
+
+    .pill.blue .dot{ background: var(--blue); }
+    .pill.green .dot{ background: var(--green); }
+    .pill.orange .dot{ background: var(--orange); }
+    .pill.pink .dot{ background: var(--pink); }
+
+    /* Legend */
+    .legend{
+      border-top: 1px solid var(--line);
+      padding: 14px 14px 16px;
+      background: #ffffff;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .legend-title{
+      width: 100%;
+      margin: 0 0 2px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .tag{
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #f8fafc;
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    code{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 12.5px;
+      padding: 2px 6px;
+      border-radius: 8px;
+      background: #eef2ff;
+      border: 1px solid #dbeafe;
+      color: #1e3a8a;
+      font-weight: 700;
+    }
+
+    @media (max-width: 640px){
+      thead th, tbody th, tbody td{ padding: 12px; }
+      .pill{ white-space: normal; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <h1>English Tenses Overview</h1>
+    <p class="subtitle">Past | Present | Future (example + structure)</p>
+
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Aspect</th>
+              <th>Past</th>
+              <th>Present</th>
+              <th>Future</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <th>Simple</th>
+              <td>
+                <div class="cell">
+                  <div class="example">I ate pizza yesterday.</div>
+                  <div class="pill blue"><span class="dot"></span> S + V₂ + O</div>
+                </div>
+              </td>
+              <td>
+                <div class="cell">
+                  <div class="example">I eat pizza every day.</div>
+                  <div class="pill green"><span class="dot"></span> S + V₁ + O</div>
+                </div>
+              </td>
+              <td>
+                <div class="cell">
+                  <div class="example">I will eat pizza tomorrow.</div>
+                  <div class="pill orange"><span class="dot"></span> S + will + V₁ + O</div>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <th>Continuous</th>
+              <td>
+                <div class="cell">
+                  <div class="example">I was eating pizza when you arrived.</div>
+                  <div class="pill blue"><span class="dot"></span> S + was/were + V-ing + O</div>
+                </div>
+              </td>
+              <td>
+                <div class="cell">
+                  <div class="example">I am eating pizza right now.</div>
+                  <div class="pill green"><span class="dot"></span> S + am/is/are + V-ing + O</div>
+                </div>
+              </td>
+              <td>
+                <div class="cell">
+                  <div class="example">I will be eating pizza when you arrive.</div>
+                  <div class="pill orange"><span class="dot"></span> S + will be + V-ing + O</div>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <th>Perfect</th>
+              <td>
+                <div class="cell">
+                  <div class="example">I had eaten all of the pizza when you arrived.</div>
+                  <div class="pill blue"><span class="dot"></span> S + had + V₃ + O</div>
+                </div>
+              </td>
+              <td>
+                <div class="cell">
+                  <div class="example">I have eaten all of the pizza.</div>
+                  <div class="pill green"><span class="dot"></span> S + have/has + V₃ + O</div>
+                </div>
+              </td>
+              <td>
+                <div class="cell">
+                  <div class="example">I will have eaten all of the pizza by the time you arrive.</div>
+                  <div class="pill orange"><span class="dot"></span> S + will have + V₃ + O</div>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <th>Perfect Continuous</th>
+              <td>
+                <div class="cell">
+                  <div class="example">I had been eating pizza for 2 hours when you arrived.</div>
+                  <div class="pill blue"><span class="dot"></span> S + had been + V-ing + O</div>
+                </div>
+              </td>
+              <td>
+                <div class="cell">
+                  <div class="example">I have been eating pizza for 2 hours.</div>
+                  <div class="pill green"><span class="dot"></span> S + have/has been + V-ing + O</div>
+                </div>
+              </td>
+              <td>
+                <div class="cell">
+                  <div class="example">I will have been eating pizza for 2 hours when you arrive.</div>
+                  <div class="pill orange"><span class="dot"></span> S + will have been + V-ing + O</div>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="legend">
+        <div class="legend-title">Legend</div>
+        <span class="tag"><code>S</code> = Subject</span>
+        <span class="tag"><code>O</code> = Object</span>
+        <span class="tag"><code>V₁</code> = Base form (eat)</span>
+        <span class="tag"><code>V₂</code> = Past form (ate)</span>
+        <span class="tag"><code>V₃</code> = Past participle (eaten)</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

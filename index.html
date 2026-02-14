@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Useful Links</title>
+
+  <style>
+    :root{
+      --bg1:#eef2ff;
+      --bg2:#f0fdf4;
+
+      --card:#ffffff;
+      --text:#0f172a;
+      --muted:#475569;
+      --line:#e2e8f0;
+
+      /* Bright accents */
+      --blue:#2563eb;
+      --green:#16a34a;
+      --pink:#db2777;
+
+      --radius:16px;
+      --shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    }
+
+    *{ box-sizing:border-box; }
+
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans";
+      color:var(--text);
+      background: linear-gradient(135deg, var(--bg1), var(--bg2));
+      padding: clamp(14px, 3vw, 28px);
+    }
+
+    .wrap{
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    header{
+      margin-bottom: 14px;
+    }
+
+    h1{
+      margin:0 0 6px;
+      font-size: clamp(20px, 2.4vw, 30px);
+      letter-spacing: .2px;
+    }
+
+    .subtitle{
+      margin:0;
+      color:var(--muted);
+      font-size: 14px;
+    }
+
+    /* Responsive grid: 1 column on phone, 2 on desktop */
+    .grid{
+      display:grid;
+      gap: 14px;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 900px){
+      .grid{
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .card{
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+
+    .card h2{
+      margin:0;
+      padding: 14px 14px 12px;
+      font-size: 15px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .dot{
+      width:10px;
+      height:10px;
+      border-radius: 999px;
+      flex:0 0 auto;
+    }
+    .dot.blue{ background: var(--blue); }
+    .dot.pink{ background: var(--pink); }
+    .dot.green{ background: var(--green); }
+
+    /* Mobile-friendly list: no tiny targets */
+    .list{
+      list-style: none;
+      padding: 10px;
+      margin: 0;
+      display:grid;
+      gap: 10px;
+    }
+
+    a.link{
+      display:flex;
+      align-items:center;
+      justify-content: space-between;
+      gap: 12px;
+
+      padding: 12px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: #fbfdff;
+
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+
+      /* Big tap target */
+      min-height: 48px;
+    }
+
+    a.link:hover{
+      border-color: rgba(37,99,235,.35);
+      box-shadow: 0 6px 16px rgba(37,99,235,.10);
+    }
+
+    .left{
+      display:flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0; /* allow ellipsis */
+    }
+
+    .title{
+      font-size: 15px;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .url{
+      font-size: 12.5px;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+      font-weight: 600;
+    }
+
+    .arrow{
+      color: var(--blue);
+      font-weight: 900;
+      font-size: 18px;
+      line-height: 1;
+      flex: 0 0 auto;
+    }
+
+    .note{
+      padding: 12px 14px 14px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      background: #ffffff;
+    }
+
+    /* Keywords chips: wrap nicely on mobile */
+    .chips{
+      padding: 12px;
+      display:flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip{
+      display:inline-flex;
+      align-items:center;
+      padding: 8px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #f8fafc;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      user-select: all;
+    }
+
+    /* Make chips full-width on very small screens */
+    @media (max-width: 420px){
+      .chip{ width: 100%; }
+    }
+
+    /* Keywords card spans full width on desktop */
+    .span-all{
+      grid-column: 1 / -1;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Useful Links</h1>
+      <p class="subtitle">Last update 02/14/2026</p>
+    </header>
+
+    <main class="grid">
+      <!-- Useful links -->
+      <section class="card">
+        <h2><span class="dot blue"></span>Useful links</h2>
+        <ul class="list">
+          <li>
+            <a class="link" href="html/english_tenses.html" target="_blank" rel="noopener">
+              <span class="left">
+                <span class="title">english tenses</span>
+                <span class="url">english_tenses.html</span>
+              </span>
+              <span class="arrow">›</span>
+            </a>
+          </li>
+          <li>
+            <a class="link" href="https://www.vocabulary.com/resources/ipa-pronunciation/" target="_blank" rel="noopener">
+              <span class="left">
+                <span class="title">IPA pronunciation</span>
+                <span class="url">vocabulary.com/resources/ipa-pronunciation</span>
+              </span>
+              <span class="arrow">›</span>
+            </a>
+          </li>
+          <li>
+            <a class="link" href="https://scholar.google.com/" target="_blank" rel="noopener">
+              <span class="left">
+                <span class="title">Google Scholar</span>
+                <span class="url">scholar.google.com</span>
+              </span>
+              <span class="arrow">›</span>
+            </a>
+          </li>
+          <li>
+            <a class="link" href="https://sci-hub.vn/" target="_blank" rel="noopener">
+              <span class="left">
+                <span class="title">Sci-Hub</span>
+                <span class="url">sci-hub.vn</span>
+              </span>
+              <span class="arrow">›</span>
+            </a>
+          </li>
+          <li>
+            <a class="link" href="https://www.worldometers.info/" target="_blank" rel="noopener">
+              <span class="left">
+                <span class="title">Worldometer</span>
+                <span class="url">worldometers.info</span>
+              </span>
+              <span class="arrow">›</span>
+            </a>
+          </li>
+          <li>
+            <a class="link" href="https://www.geogebra.org/calculator" target="_blank" rel="noopener">
+              <span class="left">
+                <span class="title">GeoGebra Calculator</span>
+                <span class="url">geogebra.org/calculator</span>
+              </span>
+              <span class="arrow">›</span>
+            </a>
+          </li>
+        </ul>
+        <div class="note">Data Resource, website, searching tool, etc.</div>
+      </section>
+
+      <!-- AI -->
+      <section class="card">
+        <h2><span class="dot pink"></span>AI</h2>
+        <ul class="list">
+          <li>
+            <a class="link" href="https://claude.ai/new" target="_blank" rel="noopener">
+              <span class="left">
+                <span class="title">Claude</span>
+                <span class="url">claude.ai/new</span>
+              </span>
+              <span class="arrow">›</span>
+            </a>
+          </li>
+          <li>
+            <a class="link" href="https://chatgpt.com/" target="_blank" rel="noopener">
+              <span class="left">
+                <span class="title">ChatGPT</span>
+                <span class="url">chatgpt.com</span>
+              </span>
+              <span class="arrow">›</span>
+            </a>
+          </li>
+          <li>
+            <a class="link" href="https://grok.com/" target="_blank" rel="noopener">
+              <span class="left">
+                <span class="title">Grok</span>
+                <span class="url">grok.com</span>
+              </span>
+              <span class="arrow">›</span>
+            </a>
+          </li>
+          <li>
+            <a class="link" href="https://github.com/copilot" target="_blank" rel="noopener">
+              <span class="left">
+                <span class="title">GitHub Copilot</span>
+                <span class="url">github.com/copilot</span>
+              </span>
+              <span class="arrow">›</span>
+            </a>
+          </li>
+          <li>
+            <a class="link" href="https://gemini.google.com/app?hl=vi" target="_blank" rel="noopener">
+              <span class="left">
+                <span class="title">Gemini (VI)</span>
+                <span class="url">gemini.google.com/app?hl=vi</span>
+              </span>
+              <span class="arrow">›</span>
+            </a>
+          </li>
+        </ul>
+        <div class="note">AI stuff</div>
+      </section>
+
+      <!-- Keywords -->
+      <section class="card span-all">
+        <h2><span class="dot green"></span>Keywords</h2>
+
+        <div class="chips" aria-label="Search keywords">
+          <span class="chip">googlescholar</span>
+          <span class="chip">sci-hub</span>
+          <span class="chip">ilovepdf</span>
+          <span class="chip">worldometers</span>
+          <span class="chip">pinterest</span>
+          <span class="chip">geogebra</span>
+          <span class="chip">mathway</span>
+
+          <span class="chip">Luke english podcast</span>
+          <span class="chip">veretasium</span>
+          <span class="chip">Kurzgesagt In a Nutshell</span>
+          <span class="chip">Nightshift Kurzgesagt After Dark</span>
+          <span class="chip">bbc earth</span>
+          <span class="chip">MIT OpenCourseWare</span>
+        </div>
+
+        <div class="note">Tip: Tap a keyword to select/copy it quickly.</div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
